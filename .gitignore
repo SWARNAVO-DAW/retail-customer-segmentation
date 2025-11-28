@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+*.pytest_cache/
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Build files
+build/
+dist/
+
+# DO NOT ignore artifacts folder!
+# (you want to upload it)
+# artifacts/
+
+# If you want to upload model files, do NOT ignore .joblib or .pkl
+# *.joblib
+# *.pkl
+# -----------------------
