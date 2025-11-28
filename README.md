@@ -52,6 +52,7 @@ Dataset is loaded inside the project under the `data/` folder (optional).
 
 ---
 ## 📂 **Project Folder Structure**
+
 Retail-Customer-Segmentation/
 │
 ├── app.py # Streamlit application
