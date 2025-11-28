@@ -121,5 +121,4 @@ python -m streamlit run app.py
 ✔ RFM-based prediction
 ✔ Cluster profile explorer
 ✔ File upload option for external artifacts
-## 📂 **Project Folder Structure**
 
